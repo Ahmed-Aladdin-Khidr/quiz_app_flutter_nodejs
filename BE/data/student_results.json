@@ -1,0 +1,98 @@
+[
+  {
+    "user_id": "1",
+    "quiz_id": "q1",
+    "success_rate": 83,
+    "correct_count": 5,
+    "wrong_count": 1,
+    "total_questions": 6
+  },
+  {
+    "user_id": "1",
+    "quiz_id": "q2",
+    "success_rate": 50,
+    "correct_count": 3,
+    "wrong_count": 3,
+    "total_questions": 6
+  },
+  {
+    "user_id": "2",
+    "quiz_id": "q1",
+    "success_rate": 50,
+    "correct_count": 3,
+    "wrong_count": 3,
+    "total_questions": 6
+  },
+  {
+    "user_id": "2",
+    "quiz_id": "q2",
+    "success_rate": 50,
+    "correct_count": 3,
+    "wrong_count": 3,
+    "total_questions": 6
+  },
+  {
+    "user_id": "3",
+    "quiz_id": "q1",
+    "success_rate": 50,
+    "correct_count": 3,
+    "wrong_count": 3,
+    "total_questions": 6
+  },
+  {
+    "user_id": "5",
+    "quiz_id": "q1",
+    "success_rate": 33,
+    "correct_count": 2,
+    "wrong_count": 4,
+    "total_questions": 6
+  },
+  {
+    "user_id": "6",
+    "quiz_id": "q1",
+    "success_rate": 50,
+    "correct_count": 3,
+    "wrong_count": 3,
+    "total_questions": 6
+  },
+  {
+    "user_id": "8",
+    "quiz_id": "q1",
+    "success_rate": 83,
+    "correct_count": 5,
+    "wrong_count": 1,
+    "total_questions": 6
+  },
+  {
+    "user_id": "8",
+    "quiz_id": "q2",
+    "success_rate": 33,
+    "correct_count": 2,
+    "wrong_count": 4,
+    "total_questions": 6
+  },
+  {
+    "user_id": "9",
+    "quiz_id": "q1",
+    "success_rate": 100,
+    "correct_count": 6,
+    "wrong_count": 0,
+    "total_questions": 6
+  },
+  {
+    "user_id": "10",
+    "quiz_id": "q1",
+    "success_rate": 100,
+    "correct_count": 6,
+    "wrong_count": 0,
+    "total_questions": 6
+  },
+  {
+    "user_id": "10",
+    "quiz_id": "q2",
+    "success_rate": 33,
+    "correct_count": 2,
+    "wrong_count": 4,
+    "total_questions": 6
+  }
+]

@@ -1,0 +1,390 @@
+[
+  {
+    "user_id": "1",
+    "quizzes": [
+      {
+        "quiz_id": "q1",
+        "answers": [
+          {
+            "question_id": "q1_1",
+            "answer_id": "a2"
+          },
+          {
+            "question_id": "q1_2",
+            "answer_id": "a5"
+          },
+          {
+            "question_id": "q1_3",
+            "answer_id": "a11"
+          },
+          {
+            "question_id": "q1_4",
+            "answer_id": "a14"
+          },
+          {
+            "question_id": "q1_5",
+            "answer_id": "a17"
+          },
+          {
+            "question_id": "q1_6",
+            "answer_id": "a20"
+          }
+        ]
+      },
+      {
+        "quiz_id": "q2",
+        "answers": [
+          {
+            "question_id": "q2_1",
+            "answer_id": "a7"
+          },
+          {
+            "question_id": "q2_2",
+            "answer_id": "a24"
+          },
+          {
+            "question_id": "q2_3",
+            "answer_id": "a26"
+          },
+          {
+            "question_id": "q2_4",
+            "answer_id": "a29"
+          },
+          {
+            "question_id": "q2_5",
+            "answer_id": "a33"
+          },
+          {
+            "question_id": "q2_6",
+            "answer_id": "a35"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "2",
+    "quizzes": [
+      {
+        "quiz_id": "q1",
+        "answers": [
+          {
+            "question_id": "q1_1",
+            "answer_id": "a1"
+          },
+          {
+            "question_id": "q1_2",
+            "answer_id": "a6"
+          },
+          {
+            "question_id": "q1_3",
+            "answer_id": "a11"
+          },
+          {
+            "question_id": "q1_4",
+            "answer_id": "a14"
+          },
+          {
+            "question_id": "q1_5",
+            "answer_id": "a17"
+          },
+          {
+            "question_id": "q1_6",
+            "answer_id": "a21"
+          }
+        ]
+      },
+      {
+        "quiz_id": "q2",
+        "answers": [
+          {
+            "question_id": "q2_1",
+            "answer_id": "a7"
+          },
+          {
+            "question_id": "q2_2",
+            "answer_id": "a23"
+          },
+          {
+            "question_id": "q2_3",
+            "answer_id": "a26"
+          },
+          {
+            "question_id": "q2_4",
+            "answer_id": "a29"
+          },
+          {
+            "question_id": "q2_5",
+            "answer_id": "a33"
+          },
+          {
+            "question_id": "q2_6",
+            "answer_id": "a36"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "3",
+    "quizzes": [
+      {
+        "quiz_id": "q1",
+        "answers": [
+          {
+            "question_id": "q1_1",
+            "answer_id": "a1"
+          },
+          {
+            "question_id": "q1_2",
+            "answer_id": "a5"
+          },
+          {
+            "question_id": "q1_3",
+            "answer_id": "a11"
+          },
+          {
+            "question_id": "q1_4",
+            "answer_id": "a14"
+          },
+          {
+            "question_id": "q1_5",
+            "answer_id": "a17"
+          },
+          {
+            "question_id": "q1_6",
+            "answer_id": "a21"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "5",
+    "quizzes": [
+      {
+        "quiz_id": "q1",
+        "answers": [
+          {
+            "question_id": "q1_1",
+            "answer_id": "a1"
+          },
+          {
+            "question_id": "q1_2",
+            "answer_id": "a5"
+          },
+          {
+            "question_id": "q1_3",
+            "answer_id": "a12"
+          },
+          {
+            "question_id": "q1_4",
+            "answer_id": "a14"
+          },
+          {
+            "question_id": "q1_5",
+            "answer_id": "a17"
+          },
+          {
+            "question_id": "q1_6",
+            "answer_id": "a21"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "6",
+    "quizzes": [
+      {
+        "quiz_id": "q1",
+        "answers": [
+          {
+            "question_id": "q1_1",
+            "answer_id": "a2"
+          },
+          {
+            "question_id": "q1_2",
+            "answer_id": "a5"
+          },
+          {
+            "question_id": "q1_3",
+            "answer_id": "a11"
+          },
+          {
+            "question_id": "q1_4",
+            "answer_id": "a14"
+          },
+          {
+            "question_id": "q1_5",
+            "answer_id": "a18"
+          },
+          {
+            "question_id": "q1_6",
+            "answer_id": "a21"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "8",
+    "quizzes": [
+      {
+        "quiz_id": "q1",
+        "answers": [
+          {
+            "question_id": "q1_1",
+            "answer_id": "a2"
+          },
+          {
+            "question_id": "q1_2",
+            "answer_id": "a5"
+          },
+          {
+            "question_id": "q1_3",
+            "answer_id": "a11"
+          },
+          {
+            "question_id": "q1_4",
+            "answer_id": "a14"
+          },
+          {
+            "question_id": "q1_5",
+            "answer_id": "a17"
+          },
+          {
+            "question_id": "q1_6",
+            "answer_id": "a20"
+          }
+        ]
+      },
+      {
+        "quiz_id": "q2",
+        "answers": [
+          {
+            "question_id": "q2_1",
+            "answer_id": "a8"
+          },
+          {
+            "question_id": "q2_2",
+            "answer_id": "a24"
+          },
+          {
+            "question_id": "q2_3",
+            "answer_id": "a27"
+          },
+          {
+            "question_id": "q2_4",
+            "answer_id": "a29"
+          },
+          {
+            "question_id": "q2_5",
+            "answer_id": "a32"
+          },
+          {
+            "question_id": "q2_6",
+            "answer_id": "a35"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "9",
+    "quizzes": [
+      {
+        "quiz_id": "q1",
+        "answers": [
+          {
+            "question_id": "q1_1",
+            "answer_id": "a2"
+          },
+          {
+            "question_id": "q1_2",
+            "answer_id": "a4"
+          },
+          {
+            "question_id": "q1_3",
+            "answer_id": "a11"
+          },
+          {
+            "question_id": "q1_4",
+            "answer_id": "a14"
+          },
+          {
+            "question_id": "q1_5",
+            "answer_id": "a17"
+          },
+          {
+            "question_id": "q1_6",
+            "answer_id": "a20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "10",
+    "quizzes": [
+      {
+        "quiz_id": "q1",
+        "answers": [
+          {
+            "question_id": "q1_1",
+            "answer_id": "a2"
+          },
+          {
+            "question_id": "q1_2",
+            "answer_id": "a4"
+          },
+          {
+            "question_id": "q1_3",
+            "answer_id": "a11"
+          },
+          {
+            "question_id": "q1_4",
+            "answer_id": "a14"
+          },
+          {
+            "question_id": "q1_5",
+            "answer_id": "a17"
+          },
+          {
+            "question_id": "q1_6",
+            "answer_id": "a20"
+          }
+        ]
+      },
+      {
+        "quiz_id": "q2",
+        "answers": [
+          {
+            "question_id": "q2_1",
+            "answer_id": "a8"
+          },
+          {
+            "question_id": "q2_2",
+            "answer_id": "a23"
+          },
+          {
+            "question_id": "q2_3",
+            "answer_id": "a26"
+          },
+          {
+            "question_id": "q2_4",
+            "answer_id": "a29"
+          },
+          {
+            "question_id": "q2_5",
+            "answer_id": "a33"
+          },
+          {
+            "question_id": "q2_6",
+            "answer_id": "a36"
+          }
+        ]
+      }
+    ]
+  }
+]
